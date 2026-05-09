@@ -1,0 +1,70 @@
+<html lang="english">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Webmaster</title>
+    <link href="/projects.css" rel="stylesheet" type="text/css" media="all">
+    <script src="/projects.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Coda">
+</head>
+<body>
+    <div class="container">
+    <div class="aside">
+        <p><a href="#">Back home</a></p>
+        <center>
+        <h1>Title</h1>
+        <hr>
+        <p>Little welcome msg or smth</p>
+        <br>
+        <hr>
+        <p><i>Topics</i></p>
+        <p><i>filler, filler</i></p>
+        <br>
+        <hr>
+        </center>
+        
+        <!--
+        TO ADD A NEW TOPIC
+
+        1. put this above your last log
+            <div class="log">
+            <h2 class="loglink" onclick="openPost(event, 'posttag')">Title</h2>
+            <p><i>filler, filler</i></p>
+            </div>
+
+        2. add your content under the last content
+
+            <div id="posttag" class="main">
+            <h1>Title</h1>
+            <hr>
+             <p>Put whatever you want here, its scrolls.</p>
+            </div>
+
+        yer done :)
+        -->>
+        
+
+        <div style="display: flex; flex-wrap: wrap;">
+            
+        <div class="log">
+            <h2 class="loglink" onclick="openPost(event, 'php1')">Title</h2>
+            <p><i>filler, filler</i></p>
+        </div>
+
+        </div>
+    </div>
+
+        <div id="php1" class="main">
+            <h1>Title</h1>
+            <hr>
+             <p>Put whatever you want here, its scrolls.</p>
+        </div>
+
+    </div>
+
+    <div class="pagedoll">
+        <img src="/assets/ks.png">
+    </div>
+
+</body>
+</html>
